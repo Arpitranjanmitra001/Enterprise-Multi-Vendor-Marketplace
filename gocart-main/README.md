@@ -4,10 +4,12 @@
   <p>
     An open-source multi-vendor e-commerce platform built with Next.js and Tailwind CSS.
   </p>
+</div>
+<div align="center">
+  <h1><img src="https://enterprise-multi-vendor-marketplace-gs.vercel.app/favicon.ico" width="20" height="20" alt="enterprise-multi-vendor-marketplace Favicon">
+   enterprise-multi-vendor-marketplace</h1>
   <p>
-    <a href="https://github.com/GreatStackDev/enterprise-multi-vendor-marketplace/blob/main/LICENSE.md"><img src="https://img.shields.io/github/license/GreatStackDev/enterprise-multi-vendor-marketplace?style=for-the-badge" alt="License"></a>
-    <a href="https://github.com/GreatStackDev/enterprise-multi-vendor-marketplace/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge" alt="PRs Welcome"></a>
-    <a href="https://github.com/GreatStackDev/enterprise-multi-vendor-marketplace/issues"><img src="https://img.shields.io/github/issues/GreatStackDev/enterprise-multi-vendor-marketplace?style=for-the-badge" alt="GitHub issues"></a>
+    An open-source multi-vendor e-commerce platform built with Next.js and Tailwind CSS.
   </p>
 </div>
 
@@ -61,12 +63,6 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 You can start editing the page by modifying `app/(public)/page.js`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Outfit](https://vercel.com/font), a new font family for Vercel.
-
----
-
-## 🤝 Contributing <a name="-contributing"></a>
-
-We welcome contributions! Please see our [CONTRIBUTING.md](./CONTRIBUTING.md) for more details on how to get started.
 
 ---
 
